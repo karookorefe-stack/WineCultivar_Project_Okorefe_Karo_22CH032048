@@ -1,6 +1,7 @@
-Name: Obisesan Anjolaoluwa
-Matric Number: 22CH032040
+Name: Okorefe Karo
+Matric Number: 22CH032048
 Machine Learning Algorithm Used: Support Vector Machine (SVM)
 Model Persistence Method: Joblib
 Live URL: https://winecultivar-project-obisesan.onrender.com
-GitHub Repository: https://github.com/Anjola10/WineCultivar_Project_Obisesan_Anjolaoluwa_22CH032040.git
+GitHub Repository: https://github.com/karookorefe-stack/WineCultivar_Project_Okorefe_Karo_22CH032048.git
+
