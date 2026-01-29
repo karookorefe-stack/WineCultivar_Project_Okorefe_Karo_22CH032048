@@ -2,6 +2,7 @@ Name: Okorefe Karo
 Matric Number: 22CH032048
 Machine Learning Algorithm Used: Support Vector Machine (SVM)
 Model Persistence Method: Joblib
-Live URL: https://winecultivar-project-obisesan.onrender.com
+Live URL: https://winecultivar-project-okorefe-karo.onrender.com
 GitHub Repository: https://github.com/karookorefe-stack/WineCultivar_Project_Okorefe_Karo_22CH032048.git
+
 
